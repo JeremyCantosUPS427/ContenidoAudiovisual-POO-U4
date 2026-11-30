@@ -1,0 +1,7 @@
+/bin/
+/target/
+/test/target/
+/datos/*.dat
+
+# Project exclude paths
+/test/
